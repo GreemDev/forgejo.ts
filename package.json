@@ -1,0 +1,25 @@
+{
+  "name": "forgejo-api",
+  "version": "1.0.0",
+  "description": "JS/TS Client API for Forgejo.",
+  "main": "./dist/index.js",
+  "typings": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "generate": "cd ../ && rm -rf forgejo-api/src && openapi -c fetch -o forgejo-api/src -i https://codeberg.org/swagger.v1.json --name=Forgejo --useOptions",
+    "build": "npx tsc"
+  },
+  "keywords": [],
+  "author": "GreemDev",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "eslint": "^10.2.0",
+    "prettier": "^3.8.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
